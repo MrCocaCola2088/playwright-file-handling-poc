@@ -1,0 +1,2 @@
+# Place sample.pdf, notes.txt or other test files here.
+# Tests also demonstrate in-memory buffers via setInputFiles({ name, mimeType, buffer }).
